@@ -1,0 +1,134 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f5f0;
+    color: #263238;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: bold;
+    color: #d9b879 !important;
+}
+
+.hero {
+    min-height: 450px;
+    background: linear-gradient(#0007, #0007),
+                url("images/egypt.jpg") center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 65px);
+    font-weight: bold;
+}
+
+.section-title {
+    font-weight: bold;
+    color: #7b552b;
+    margin-bottom: 25px;
+}
+
+.place-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.place-card:hover {
+    transform: translateY(-6px);
+}
+
+.place-card img {
+    height: 230px;
+    object-fit: cover;
+}
+
+footer {
+    background: #202b32;
+    color: white;
+}
+.sidebar {
+    background: #202b32;
+}
+
+@media (min-width: 768px) {
+    .sidebar {
+        min-height: 100vh;
+    }
+}
+
+.sidebar-title {
+    color: #d9b879;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 0 20px 15px;
+}
+
+.sidebar .nav-link {
+    color: #d8d8d8;
+    padding: 10px 20px;
+    border-left: 3px solid transparent;
+}
+
+.sidebar .nav-link i {
+    margin-right: 8px;
+}
+
+.sidebar .nav-link:hover {
+    color: #d9b879;
+    background: #27343d;
+}
+
+.sidebar .nav-link.active {
+    color: #202b32;
+    background: #d9b879;
+    font-weight: bold;
+}
+
+.sidebar .sidebar-divider {
+    border-color: #3a4750;
+    margin: 12px 20px;
+}
+
+[data-bs-theme="dark"] body {
+    background: #16202a;
+    color: #e9e4da;
+}
+
+[data-bs-theme="dark"] .section-title {
+    color: #d9b879;
+}
+
+[data-bs-theme="dark"] .place-card .badge {
+    background: #7b552b !important;
+}
+
+[data-bs-theme="dark"] .hero {
+    background: linear-gradient(#000a, #000a),
+                url("images/egypt.jpg") center/cover;
+}
+
+.search-box {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+[data-bs-theme="dark"] .search-box {
+    background: #202b32;
+}
+
+.gallery-img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+}
